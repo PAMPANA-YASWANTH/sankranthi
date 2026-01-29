@@ -1,0 +1,45 @@
+<!-- Task: Create a "Kite Festival Schedule" webpage
+- Create a table showing event schedule (time, event, location)
+- Use table headers (th), rows (tr), and data cells (td)
+- Add colspan and rowspan in tables
+- Use semantic tags: header, nav, main, section, article, footer
+- Create a simple navigation menu
+- Use div and span for organization
+- Add a simple embedded Google Map (using iframe) -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header id="top"><h1>KITE FESTIVAL SCHEDULE</h1></header>
+    <nav><ul>
+    <li><a href="#schedule">Schedule</a></li>
+<li><a href="#location">location</a></li></ul>
+</nav><br><hr><br>
+<main><section id="schedule"> <table border="2" cellspacing="1" cellpadding="2" width="400" height="200"><b><caption >SCHEDULE</caption></b><tr><th >TIME</th><th>EVENT</th><th>LOCATION</th></tr>
+    <tr><td>9:00 AM</td><td rowspan="2" align="center">Kite Flying</td><td>open ground</td></tr><tr><td>10:00 AM</td><td>Cock Fights</td></tr><tr><td colspan="3" align="center">LUNCH BREAK</td></tr><tr><td>3:00 P.M</td><td>Rangoli competetion</td><td>Main stage</td></tr></table></section><br><hr>
+<br>
+<section id="about">
+        <article>
+            <h2>About the Festival</h2>
+            <div>
+                <p>
+                    The <span>Kite Festival</span> is a traditional celebration where people
+                    fly colorful kites and enjoy cultural events.
+                </p>
+            </div>
+        </article>
+    </section><hr><br>
+<section><iframe src="" frameborder="1" name="iframe1"></iframe></section><br>
+<section id="location"><a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5555555555557!2d78.4867!3d17.3850" target="iframe1"><img src="./map.jpeg" width="50"></a></section><br><hr><br>
+<footer>
+    <p>&copy; 2026 Kite Festival Committee</p>
+</footer>
+</main>
+</body>
+</html>
